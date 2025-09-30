@@ -1,6 +1,6 @@
 public class Device {
     public String model = "Generic Device";
-    protected int powerLevel; // Protected members are inherited
+     protected int powerLevel; // Protected members are inherited
 
     // Required constructor for base initialization
     public Device(int startPower) {

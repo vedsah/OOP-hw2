@@ -5,8 +5,14 @@ public class Point {
     // Default Constructor (Exercise 3 modification needed here)
     public Point() {
         // Automatically provided if none defined
+        this(0); //calls one argument constructor with value 0
     }
-
+    // One-argument constructor
+    public Point(int size) {
+        // Shadowing resolution used here
+        this.x = size; //setting both x and y to same value
+        this.y = size;
+    }
     // Two-argument constructor
     public Point(int x, int y) {
         // Shadowing resolution used here
